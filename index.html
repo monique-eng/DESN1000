@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alex Taylor — Engineering Graduate</title>
+    <meta
+      name="description"
+      content="Portfolio of Alex Taylor, a recent engineering graduate focused on building reliable products."
+    />
+    <meta name="color-scheme" content="dark light" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="header" data-header>
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <span class="brand__mark" aria-hidden="true">AT</span>
+          <span class="brand__text">Alex Taylor</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button
+            class="nav__toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-links"
+            data-nav-toggle
+          >
+            <span class="sr-only">Open navigation</span>
+            <span class="nav__toggleIcon" aria-hidden="true"></span>
+          </button>
+
+          <ul class="nav__links" id="nav-links" data-nav-links>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero" id="top">
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <p class="kicker">Recent Engineering Graduate</p>
+            <h1 class="hero__title">
+              I build reliable systems and thoughtful products.
+            </h1>
+            <p class="hero__lead">
+              I’m Alex Taylor, a graduate engineer with experience across
+              design, prototyping, and delivering data-driven solutions. I care
+              about clarity, performance, and shipping work people trust.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#projects">View projects</a>
+              <a class="btn btn--ghost" href="#contact">Get in touch</a>
+              <a class="btn btn--muted" href="./resume.pdf" download>
+                Download résumé
+              </a>
+            </div>
+
+            <ul class="hero__meta">
+              <li><strong>Location:</strong> Sydney, AU</li>
+              <li><strong>Interests:</strong> mechanical design, data, product</li>
+              <li><strong>Open to:</strong> graduate roles & internships</li>
+            </ul>
+
+            <div class="hero__social" aria-label="Social links">
+              <a href="#" aria-label="LinkedIn (update link)">LinkedIn</a>
+              <a href="#" aria-label="GitHub (update link)">GitHub</a>
+              <a href="#" aria-label="Email (update link)">Email</a>
+            </div>
+          </div>
+
+          <div class="hero__card" aria-label="Profile highlights">
+            <div class="profile">
+              <div class="profile__avatar" aria-hidden="true">
+                <span>AT</span>
+              </div>
+              <div class="profile__body">
+                <p class="profile__name">Alex Taylor</p>
+                <p class="profile__role">Graduate Engineer</p>
+                <p class="profile__tagline">
+                  Comfortable in CAD, Python, and communicating with teams.
+                </p>
+              </div>
+            </div>
+
+            <dl class="stats" aria-label="Quick stats">
+              <div class="stats__item">
+                <dt>Projects</dt>
+                <dd>6+</dd>
+              </div>
+              <div class="stats__item">
+                <dt>Tools</dt>
+                <dd>CAD • Python • MATLAB</dd>
+              </div>
+              <div class="stats__item">
+                <dt>Focus</dt>
+                <dd>Design → Test → Iterate</dd>
+              </div>
+            </dl>
+
+            <div class="cardNote">
+              <p>
+                Tip: replace placeholder text and links, then export your résumé
+                as <code>resume.pdf</code> in this folder.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section__head">
+            <h2>Projects</h2>
+            <p>
+              A few highlights. Each card includes the problem, your approach,
+              and measurable results.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card">
+              <div class="card__top">
+                <h3>Capstone: Smart Energy Monitor</h3>
+                <p class="card__subtitle">
+                  Embedded + analytics dashboard for residential load insights.
+                </p>
+              </div>
+              <ul class="chips" aria-label="Technologies">
+                <li>ESP32</li>
+                <li>Python</li>
+                <li>SQL</li>
+              </ul>
+              <p class="card__body">
+                Built a sensor pipeline and dashboard to identify peak loads and
+                recommend usage changes. Reduced sampling noise by calibrating
+                sensors and filtering signals.
+              </p>
+              <ul class="bullets">
+                <li><strong>Outcome:</strong> improved peak detection accuracy</li>
+                <li><strong>Role:</strong> firmware + data pipeline</li>
+              </ul>
+              <div class="card__actions">
+                <a class="link" href="#" aria-label="View case study (update link)"
+                  >Case study</a
+                >
+                <a class="link" href="#" aria-label="View code (update link)"
+                  >Code</a
+                >
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__top">
+                <h3>Finite Element Bracket Optimization</h3>
+                <p class="card__subtitle">
+                  Lightweight redesign with safety constraints.
+                </p>
+              </div>
+              <ul class="chips" aria-label="Technologies">
+                <li>SolidWorks</li>
+                <li>Ansys</li>
+                <li>DFM</li>
+              </ul>
+              <p class="card__body">
+                Iterated on geometry and fillets using FEA to reduce stress
+                concentrations, then validated manufacturability and tolerances.
+              </p>
+              <ul class="bullets">
+                <li><strong>Outcome:</strong> cut mass while meeting factor of safety</li>
+                <li><strong>Role:</strong> modelling, simulation, documentation</li>
+              </ul>
+              <div class="card__actions">
+                <a class="link" href="#" aria-label="View report (update link)"
+                  >Report</a
+                >
+                <a class="link" href="#" aria-label="View CAD (update link)"
+                  >CAD</a
+                >
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__top">
+                <h3>Production Dashboard for Lab Tests</h3>
+                <p class="card__subtitle">
+                  Faster reporting and fewer manual errors.
+                </p>
+              </div>
+              <ul class="chips" aria-label="Technologies">
+                <li>Excel</li>
+                <li>Python</li>
+                <li>Power BI</li>
+              </ul>
+              <p class="card__body">
+                Automated cleaning and aggregation of test results, standardised
+                naming, and shipped a dashboard for weekly reporting.
+              </p>
+              <ul class="bullets">
+                <li><strong>Outcome:</strong> reduced reporting time and rework</li>
+                <li><strong>Role:</strong> data cleaning + dashboard design</li>
+              </ul>
+              <div class="card__actions">
+                <a class="link" href="#" aria-label="View demo (update link)"
+                  >Demo</a
+                >
+                <a class="link" href="#" aria-label="View repo (update link)"
+                  >Repo</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="skills">
+        <div class="container">
+          <div class="section__head">
+            <h2>Skills</h2>
+            <p>Tools I’m comfortable using to deliver end-to-end work.</p>
+          </div>
+
+          <div class="grid grid--2">
+            <div class="panel">
+              <h3>Engineering</h3>
+              <ul class="list">
+                <li>CAD (SolidWorks / Fusion 360)</li>
+                <li>FEA basics (Ansys)</li>
+                <li>DFM & tolerance thinking</li>
+                <li>Test plans, lab documentation</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>Software & data</h3>
+              <ul class="list">
+                <li>Python (pandas, automation)</li>
+                <li>MATLAB / Simulink</li>
+                <li>SQL fundamentals</li>
+                <li>Git basics, clean documentation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section__head">
+            <h2>Experience</h2>
+            <p>Internships, part-time roles, and leadership.</p>
+          </div>
+
+          <div class="timeline" role="list">
+            <article class="timeline__item" role="listitem">
+              <div class="timeline__when">2025</div>
+              <div class="timeline__what">
+                <h3>Engineering Intern — Acme Manufacturing</h3>
+                <p class="muted">
+                  Supported production, improved test processes, and documented
+                  standards for repeatability.
+                </p>
+                <ul class="bullets">
+                  <li>
+                    Delivered a fixture redesign that reduced setup time and
+                    improved measurement consistency.
+                  </li>
+                  <li>
+                    Automated data cleanup for weekly reporting and reduced
+                    manual handling.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline__item" role="listitem">
+              <div class="timeline__when">2024</div>
+              <div class="timeline__what">
+                <h3>Tutor / Lab Assistant — University</h3>
+                <p class="muted">
+                  Helped students with mechanics and programming fundamentals.
+                </p>
+                <ul class="bullets">
+                  <li>
+                    Ran lab demos, marked reports, and clarified debugging
+                    strategies.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="education">
+        <div class="container">
+          <div class="section__head">
+            <h2>Education</h2>
+            <p>Qualification and key coursework.</p>
+          </div>
+
+          <div class="education">
+            <article class="panel">
+              <h3>Bachelor of Engineering (Honours)</h3>
+              <p class="muted">University Name • 2022–2025</p>
+              <ul class="list">
+                <li>Mechanical design • Materials • Controls</li>
+                <li>Data analysis • Experimental methods</li>
+                <li>Capstone: smart monitoring system</li>
+              </ul>
+            </article>
+
+            <article class="panel">
+              <h3>Certifications (optional)</h3>
+              <ul class="list">
+                <li>White card / safety training</li>
+                <li>SolidWorks Associate (CSWA)</li>
+                <li>Python for Data Analysis</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section__head">
+            <h2>Contact</h2>
+            <p>
+              Send a message. This form uses your email app (no backend needed).
+            </p>
+          </div>
+
+          <div class="contact">
+            <form class="form" data-contact-form>
+              <div class="form__row">
+                <label>
+                  <span>Name</span>
+                  <input name="name" autocomplete="name" required />
+                </label>
+                <label>
+                  <span>Email</span>
+                  <input
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                  />
+                </label>
+              </div>
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="5" required></textarea>
+              </label>
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit">
+                  Create email
+                </button>
+                <p class="muted small" data-form-hint>
+                  Uses a <code>mailto:</code> link — nothing is uploaded.
+                </p>
+              </div>
+            </form>
+
+            <aside class="panel contact__aside">
+              <h3>Quick links</h3>
+              <ul class="list">
+                <li>
+                  <a href="mailto:alex.taylor@example.com"
+                    >alex.taylor@example.com</a
+                  >
+                </li>
+                <li><a href="#">LinkedIn (update)</a></li>
+                <li><a href="#">GitHub (update)</a></li>
+              </ul>
+
+              <h3 class="mt">What recruiters look for</h3>
+              <ul class="list">
+                <li>Clear problem statements</li>
+                <li>Numbers: time saved, accuracy improved, mass reduced</li>
+                <li>Trade-offs and constraints</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>
+          © <span data-year></span> Alex Taylor. Built with HTML/CSS/JS.
+        </p>
+        <a class="link" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
